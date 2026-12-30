@@ -1,0 +1,22 @@
+{
+  "title": "Why the stars Vega and Altair are apart",
+  "style": "Painted watercolour and ink illustration, muted indigo, gold and cream palette, East Asian folklore motifs, soft vignette.",
+  "scenes": [
+    {"caption": "When you look at the bright star Vega,", "duration": 2.5, "image": "art/scene-01.png", "image_prompt": "A single bright star above dark pine trees at dusk, a faint red glow on the horizon."},
+    {"caption": "you aren't just seeing a burning sun.", "duration": 2.5, "image": "art/scene-02.png", "image_prompt": "A glowing star hanging in a deep night sky over a quiet valley, gold light spreading."},
+    {"caption": "As the legend goes,", "duration": 2.0, "image": "art/scene-03.png", "image_prompt": "A celestial princess in flowing blue and gold robes, standing among white clouds."},
+    {"caption": "this divine princess fell in love with an ordinary mortal man.", "duration": 3.0, "image": "art/scene-04.png", "image_prompt": "A celestial princess and a mortal herder standing close in a flowering meadow, hands almost touching."},
+    {"caption": "But when her father discovered their forbidden romance...", "duration": 3.0, "image": "art/scene-05.png", "image_prompt": "A stern heavenly ruler in a crimson robe emerging from clouds above mountains and a temple."},
+    {"caption": "the princess was transformed into the star Vega,", "duration": 2.5, "image": "art/scene-06.png", "image_prompt": "A bright eight-pointed star blazing in a dark sky, with a fainter star nearby."},
+    {"caption": "and her lover became Altair.", "duration": 2.0, "image": "art/scene-07.png", "image_prompt": "A fainter golden star across the dark sky from the brighter one, sparks of light between them."},
+    {"caption": "To keep them apart, her father placed an uncrossable river,", "duration": 3.0, "image": "art/scene-08.png", "image_prompt": "A swirling river of stars and gold dust flowing through a dark sky, carrying deep red and violet tones."},
+    {"caption": "the Milky Way, between them.", "duration": 2.0, "image": "art/scene-09.png", "image_prompt": "A dense starfield with a wide band of light and dust across the night, ornamental stars in the corners."},
+    {"caption": "But once a year, on the seventh moon,", "duration": 2.5, "image": "art/scene-10.png", "image_prompt": "A crescent moon framed by a ring of gold stars on an aged parchment scroll."},
+    {"caption": "a massive flock of birds forms a bridge across the galaxy.", "duration": 3.0, "image": "art/scene-11.png", "image_prompt": "A vast flock of dark birds knitting wings together into a bridge over a glowing green and blue galaxy."},
+    {"caption": "But this cosmic crossing is incredibly dangerous.", "duration": 2.5, "image": "art/scene-12.png", "image_prompt": "Black and white birds with outstretched wings crossing a pale sky, a few falling away."},
+    {"caption": "Some birds fall, and Altair fails to make it across.", "duration": 3.0, "image": "art/scene-13.png", "image_prompt": "A lone figure reaching upward while falling through dark clouds."},
+    {"caption": "So the heartbroken princess weeps,", "duration": 2.5, "image": "art/scene-14.png", "image_prompt": "A princess in blue robes with her face in her hands, standing on a cloud beside the starry river."},
+    {"caption": "and whenever it rains in Japan around this time,", "duration": 3.0, "image": "art/scene-15.png", "image_prompt": "Red maple leaves wet with rain in front of misty wooden houses at dusk."},
+    {"caption": "raindrops are said to be the tears of Vega.", "duration": 3.0, "image": "art/scene-16.png", "image_prompt": "Large glass-like raindrops each holding a tiny star, against a dark red background."}
+  ]
+}
